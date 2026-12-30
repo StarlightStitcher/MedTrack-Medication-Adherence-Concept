@@ -1,5 +1,7 @@
 # MedTrack — Medication Adherence Concept
 
+![MedTrack design concept banner](assets/medtrack-banner.png)
+
 ![Project status](https://img.shields.io/badge/status-design%20concept-7b6aa8)
 ![Project type](https://img.shields.io/badge/project-biomedical%20engineering-527c9a)
 
