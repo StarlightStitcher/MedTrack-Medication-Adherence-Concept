@@ -17,6 +17,10 @@ The project developed through two distinct design iterations. Keeping both is im
 
 The initial concept used a reusable prescription-bottle cap with a magnet and reed switch to detect bottle access. A microcontroller and real-time clock (RTC) would record timestamps, while a local LED/display and connected mobile application would support reminders.
 
+![Exploded illustration of the original electronic smart-cap concept](assets/original-smart-cap-exploded.jpg)
+
+*Original smart-cap design illustration from the course presentation. This is a conceptual drawing, not a photograph or evidence of a fabricated prototype.*
+
 Proposed elements included:
 - Reed switch and magnet to detect cap/bottle state changes.
 - Microcontroller and RTC for event timing and reminder logic.
@@ -29,6 +33,10 @@ The early design investigation also considered water resistance, child-resistant
 ### 2. MedTrack 2.0 — NFC-based concept
 
 The second iteration simplified the design by replacing the powered electronic cap with a removable NFC tag integrated inside a compatible prescription-bottle cap.
+
+![NFC tag placement concept inside a prescription-bottle cap](assets/medtrack2-nfc-cap.jpg)
+
+*MedTrack 2.0 NFC placement concept shown in the updated project quad chart.*
 
 **Intended interaction**
 1. The user configures medication details and a schedule in a mobile application.
@@ -71,6 +79,8 @@ MedTrack-Medication-Adherence-Concept/
 │   ├── prior-art-and-standards.md
 │   └── ethics-and-limitations.md
 └── assets/
+    ├── original-smart-cap-exploded.jpg
+    ├── medtrack2-nfc-cap.jpg
     └── README.md
 ```
 
