@@ -6,7 +6,9 @@ MedTrack progressed through two concept iterations during the Spring 2026 EGRB 3
 
 The first proposed design was a reusable, powered prescription-bottle cap. A magnet and reed switch would detect a change in cap/bottle state. A microcontroller and real-time clock (RTC) would timestamp events and support reminder logic. The concept included a rechargeable battery, LED indicator, and an optional display and mobile application.
 
-The exploded design drawing in the original project presentation shows a layered cap arrangement: top cover and display/LED, an electronics layer, a battery and sensing arrangement, and a threaded cap base. A magnet was illustrated at the bottle neck.
+![Exploded illustration of the original electronic smart-cap concept](../assets/original-smart-cap-exploded.jpg)
+
+*The exploded drawing from the original project presentation illustrates a layered cap concept. It is a design illustration, not a manufacturing drawing or photograph of a fabricated prototype.*
 
 This architecture offered automatic detection of bottle access, but it introduced battery charging, additional electronics, packaging constraints, and more complicated mechanical integration.
 
@@ -26,6 +28,10 @@ Feedback also emphasized clear reminders, low setup burden, privacy controls, du
 ## Iteration 2 — MedTrack 2.0 NFC concept
 
 The revised concept used a removable NFC tag placed inside a compatible prescription-bottle cap and paired with a mobile application. The user would tap a phone to the tag to create a timestamped log entry. The app would compare entries with a user-configured schedule and provide reminders.
+
+![NFC tag placement concept inside a prescription-bottle cap](../assets/medtrack2-nfc-cap.jpg)
+
+*The NFC placement concept is shown in the updated project quad chart.*
 
 The NFC design removed the cap's powered electronics, battery, reed switch, and wireless transmission requirements. The project materials describe the tag as transferable between caps, with adhesive replacement considered as a practical limitation.
 
